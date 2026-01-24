@@ -1,6 +1,46 @@
 # 💫 About Me:
 I am Ahmad Nour Eldin, founder of Taghleef Tech, an Egyptian company specialized in developing packaging machines and smart industrial automation systems.<br>My work combines mechanical engineering, PLC programming, microcontrollers (Arduino/ESP32), and AI-driven automation to build high-efficiency packaging solutions fully integrated with Odoo and modern data systems.<br><br>On GitHub, I focus on projects related to:<br><br>Custom Odoo modules (CRM, Warranty, Manufacturing, Website)<br><br>Industrial control systems (PLC, Arduino, ESP32)<br><br>Mechanical-software integrations for packaging machinery<br><br>WebRTC, Asterisk, and real-time communication systems<br><br>DevOps, automation workflows, and n8n integrations<br><br>I build practical, production-ready tools that bridge mechanical design, control logic, and intelligent software—turning factory needs into real, working solutions.
 
+## ❓ FAQ - Frequently Asked Questions
+
+### كيف أقوم بتسجيل دفعة بعد فشل الدفعة السابقة؟
+**How do I register a payment after a previous payment failure?**
+
+إذا تلقيت إشعارًا بالبريد الإلكتروني يفيد بفشل دفعة سابقة، اتبع الخطوات التالية:
+
+**If you received an email notification about a failed payment, follow these steps:**
+
+#### في نظام Odoo / In Odoo System:
+
+**بالعربية:**
+1. **الدخول إلى حسابك**: قم بتسجيل الدخول إلى حساب Odoo الخاص بك
+2. **الوصول إلى الفواتير**: انتقل إلى قسم المحاسبة → فواتير العملاء
+3. **البحث عن الفاتورة**: ابحث عن الفاتورة التي فشلت دفعتها (حالة: غير مدفوعة)
+4. **تسجيل دفعة جديدة**: 
+   - افتح الفاتورة
+   - انقر على زر "تسجيل دفعة"
+   - اختر طريقة الدفع المناسبة
+   - أدخل المبلغ والتاريخ
+   - انقر على "تأكيد"
+5. **التحقق**: تأكد من تحديث حالة الفاتورة إلى "مدفوعة"
+
+**In English:**
+1. **Login to your account**: Sign in to your Odoo account
+2. **Access invoices**: Navigate to Accounting → Customer Invoices
+3. **Find the invoice**: Search for the invoice with failed payment (Status: Unpaid)
+4. **Register new payment**:
+   - Open the invoice
+   - Click on "Register Payment" button
+   - Select appropriate payment method
+   - Enter amount and date
+   - Click "Confirm"
+5. **Verify**: Ensure the invoice status updates to "Paid"
+
+#### للدعم الفني / For Technical Support:
+📧 Email: admin@taghleef-tech.com  
+🌐 Website: [Taghleef Tech](https://www.taghleef-tech.com)
+
+---
 
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/taghleeftech) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/taghleeftech) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/taghleeftech) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/taghleeftech) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@taghleeftech) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:admin@taghleef-tech.com) 
